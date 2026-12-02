@@ -1910,5 +1910,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/ea031383401_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/0001213900-26-124958-index.htm",
     "saved_at": "2026-12-02T06:08:12+08:00"
+  },
+  {
+    "cik": "1807794",
+    "company": "Credo Technology Group Holding Ltd",
+    "accession": "0001628280-26-076473",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 540.189,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 540,189"
+      },
+      "operating_income": {
+        "value": 144.082,
+        "unit": "USD millions",
+        "quote": "Operating income | 144,082"
+      },
+      "net_income": {
+        "value": 156.977,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 156,977"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80"
+      }
+    },
+    "guidance": {
+      "text": "Credo expects revenue of $645.0 million to $655.0 million for the third quarter of fiscal 2027.",
+      "quote": "Revenue is expected to be between $645.0 million and $655.0 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Credo had record results, with revenue of $540.2 million, up 102% year over year.",
+        "quote": "Credo delivered record financial results in the second quarter of fiscal 2027, with revenue of $540.2 million and non-GAAP net income of $271.1 million, growing 102% and 112% year-over-year, respectively."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the full-spectrum connectivity strategy positions Credo for expanding connectivity markets.",
+        "quote": "Our full-spectrum connectivity strategy positions us to capitalize on the rapidly expanding front-end, scale-out, scale-up and scale-in connectivity markets."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the opportunity is to improve the economics of AI, not only to connect more accelerators.",
+        "quote": "Ultimately, our opportunity is not simply to connect more accelerators, but to fundamentally improve the economics of AI."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results a record and stresses growth and the size of the opportunity, naming no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1807794-0001628280-26-076473.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm",
+    "saved_at": "2026-12-03T06:08:46+08:00"
+  },
+  {
+    "cik": "1441816",
+    "company": "MongoDB, Inc.",
+    "accession": "0001628280-26-076462",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 781.702,
+        "unit": "USD millions",
+        "quote": "Total revenue | 781,702"
+      },
+      "operating_income": {
+        "value": 34.148,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 34,148"
+      },
+      "net_income": {
+        "value": 60.969,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 60,969"
+      },
+      "diluted_eps": {
+        "value": 0.74,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.74"
+      }
+    },
+    "guidance": {
+      "text": "MongoDB expects fourth-quarter fiscal 2027 revenue of $814 million to $819 million.",
+      "quote": "Revenues are expected to be in the range of: | $814 million to $819 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter was strong, with 24% revenue growth and strong profitability.",
+        "quote": "We delivered strong third quarter results, highlighted by 24% year-over-year revenue growth and another quarter of strong profitability."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says results beat the high end of all guidance ranges.",
+        "quote": "We delivered another strong financial performance in the third quarter, exceeding the high end of all our guidance ranges,"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CFO says this was a fourth GAAP-profitable quarter, with about 100 basis points of non-GAAP operating margin improvement.",
+        "quote": "Our healthy revenue growth and disciplined execution resulted in a fourth consecutive quarter of GAAP EPS profitability and approximately 100 basis points of non-GAAP operating margin improvement year-over-year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company says it is raising full-year fiscal 2027 guidance because of strength in Atlas and EA.",
+        "quote": "Raising full year fiscal 2027 guidance due to strength in Atlas and EA"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe strong results, guidance beaten, and high confidence, and raise the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1441816-0001628280-26-076462.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
+    "saved_at": "2026-12-03T06:08:46+08:00"
   }
 ]
