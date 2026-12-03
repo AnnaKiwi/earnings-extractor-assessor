@@ -2042,5 +2042,130 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
     "saved_at": "2026-12-03T06:08:46+08:00"
+  },
+  {
+    "cik": "744187",
+    "company": "REX AMERICAN RESOURCES Corp",
+    "accession": "0000930413-26-003619",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 188.029,
+        "unit": "USD millions",
+        "quote": "Net sales and revenue | $ | 188,029"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 38.299,
+        "unit": "USD millions",
+        "quote": "Net income attributable to REX common shareholders | $ | 38,299"
+      },
+      "diluted_eps": {
+        "value": 1.15,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net income per share attributable to REX common shareholders | $ | 1.15"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the third quarter was the strongest third quarter in the company's history by net income and earnings per share.",
+        "quote": "The third quarter of 2026 was the strongest third quarter in REX’s history, based on net income and earnings per share"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The Section 45Z tax credit added $14.7 million to gross profit, and gross profit rose about 20% even without it.",
+        "quote": "We also continued to benefit from the Section 45Z tax credit program, which contributed $14.7 million directly to gross profit during the third quarter. Even excluding the benefit of these tax credits, gross profit increased approximately 20% compared with the same period last year."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management expects the expanded One Earth capacity to bring further 45Z benefits once fully operational.",
+        "quote": "We expect the expanded production capacity to provide additional benefits from the Section 45Z program once the expansion is fully operational."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it the strongest third quarter in the company's history and expects more tax-credit benefits from the expansion."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/744187-0000930413-26-003619.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326003619/c118196_ex99.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326003619/0000930413-26-003619-index.htm",
+    "saved_at": "2026-12-04T06:08:25+08:00"
+  },
+  {
+    "cik": "1108524",
+    "company": "Salesforce, Inc.",
+    "accession": "0001108524-26-000258",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 11630,
+        "unit": "USD millions",
+        "quote": "Total revenues | 11,630"
+      },
+      "operating_income": {
+        "value": 2657,
+        "unit": "USD millions",
+        "quote": "Income from operations | 2,657"
+      },
+      "net_income": {
+        "value": 2034,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 2,034"
+      },
+      "diluted_eps": {
+        "value": 2.47,
+        "unit": "USD per share",
+        "quote": "Diluted net income per share (3) | $ | 2.47"
+      }
+    },
+    "guidance": {
+      "text": "Salesforce expects fourth-quarter FY27 revenue of $12.14 billion to $12.29 billion, up 8% to 10% year on year.",
+      "quote": "Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y and 9% - 10% in CC"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says revenue was the highest in the company's history.",
+        "quote": "We delivered another exceptional quarter. Revenue was the highest in our history."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says the company achieved record margin and cRPO.",
+        "quote": "We achieved record margin and cRPO, and record cash flow over the last 12 months."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising the midpoint of full-year revenue guidance by $75 million, or $175 million in constant currency.",
+        "quote": "we're raising the midpoint of our full-year revenue guidance by $75 million in nominal currency and $175 million in constant currency"
+      },
+      {
+        "id": "M4",
+        "topic": "revenue",
+        "claim": "The CFO says the quarter delivered the reacceleration in organic growth committed to last year.",
+        "quote": "We delivered a record third quarter and the reacceleration in organic growth we committed to last year"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it an exceptional, record quarter and the CFO raises the full-year revenue guidance midpoint."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1108524-0001108524-26-000258.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm",
+    "saved_at": "2026-12-04T06:08:25+08:00"
   }
 ]
