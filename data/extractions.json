@@ -2167,5 +2167,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm",
     "saved_at": "2026-12-04T06:08:25+08:00"
+  },
+  {
+    "cik": "1506251",
+    "company": "Citius Pharmaceuticals, Inc.",
+    "accession": "0001213900-26-126487",
+    "release_date": "2026-12-03",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (November unit sales only, no figures)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO of Citius Oncology says LYMPHIR vial orders and wholesaler purchases rose for the second month in a row this quarter.",
+        "quote": "For the second consecutive month this quarter, institutional vial orders and wholesaler purchases of LYMPHIR have risen, which we believe reflects growing underlying demand"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says unit sales two months into the quarter already exceed the whole previous fiscal quarter.",
+        "quote": "with one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of growing underlying demand and the highest monthly unit sales since the launch stocking period."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1506251-0001213900-26-126487.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/ea031442401ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+    "saved_at": "2026-12-05T06:08:27+08:00"
+  },
+  {
+    "cik": "1642896",
+    "company": "Samsara Inc.",
+    "accession": "0001628280-26-077098",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 541.164,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 541,164"
+      },
+      "operating_income": {
+        "value": 45.183,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 45,183"
+      },
+      "net_income": {
+        "value": 53.81,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 53,810"
+      },
+      "diluted_eps": {
+        "value": 0.09,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share, diluted | $ | 0.09"
+      }
+    },
+    "guidance": {
+      "text": "Samsara expects total revenue of $547 million to $549 million for the fourth quarter of fiscal 2027 and $2.075 billion to $2.077 billion for the full year.",
+      "quote": "Total revenue | $547 million – $549 million | $2.075 billion – $2.077 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release highlights third-quarter revenue of $541.2 million, up 30% year on year.",
+        "quote": "Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The release says GAAP EPS was $0.09, the fifth quarter in a row of GAAP profitability.",
+        "quote": "GAAP earnings per share of $0.09, representing the fifth consecutive quarter of GAAP profitability"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO says ARR reached $2.3 billion, with a record 24 customers added above $1 million in ARR.",
+        "quote": "We’re at $2.3 billion in ARR, added a record 24 customers with more than $1 million in ARR, and grew Agent Studio usage 13x quarter over quarter."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects to stay profitable under GAAP in the fourth quarter and the full year.",
+        "quote": "GAAP net income per share, diluted | GAAP Profitable | GAAP Profitable"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the results reflect customers turning to Samsara and that the company is excited to keep innovating."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1642896-0001628280-26-077098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+    "saved_at": "2026-12-05T06:08:27+08:00"
   }
 ]
