@@ -2428,5 +2428,118 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:08:00+08:00"
+  },
+  {
+    "cik": "1020859",
+    "company": "UNITED NATURAL FOODS INC",
+    "accession": "0001020859-26-000037",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 7777,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 7,777"
+      },
+      "operating_income": {
+        "value": 98,
+        "unit": "USD millions",
+        "quote": "Operating income | 98"
+      },
+      "net_income": {
+        "value": 52,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to United Natural Foods, Inc. | $ | 52"
+      },
+      "diluted_eps": {
+        "value": 0.82,
+        "unit": "USD per share",
+        "quote": "Diluted earnings (loss) per share | $ | 0.82"
+      }
+    },
+    "guidance": {
+      "text": "UNFI reaffirms its outlook for net sales of $31.2 billion to $31.8 billion for the fiscal year ending 31 July 2027.",
+      "quote": "Net sales ($ in billions) | $31.2 - $31.8"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the team delivered a solid start to fiscal 2027.",
+        "quote": "The UNFI team delivered a solid start to fiscal 2027 as we continued executing our value creation strategy"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO expects to meet full-year commitments, including a return to positive sales growth in the second quarter.",
+        "quote": "we believe we are well positioned to deliver on our full-year commitments, including a return to positive sales growth in the second quarter of fiscal 2027"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says operating expenses fell 1.4%, helped by network optimisation and cost savings.",
+        "quote": "Reduced operating expenses by 1.4% and rate by approximately 10 basis points, reflecting benefits from network optimization and cost savings initiatives, which more than offset increases in net fuel."
+      },
+      {
+        "id": "M4",
+        "topic": "revenue",
+        "claim": "The release says net sales carried about a 300 basis point drag from optimisation actions and the end of project work.",
+        "quote": "Net sales included about a 300 basis point adverse impact from optimization actions and the unwind of project work; underlying net sales up low-single digits"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter a solid start and says the company is well positioned to meet its full-year commitments."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1020859-0001020859-26-000037.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi1q27-earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/0001020859-26-000037-index.htm",
+    "saved_at": "2026-12-10T06:07:26+08:00"
+  },
+  {
+    "cik": "1809750",
+    "company": "Edible Garden AG Inc",
+    "accession": "0001477932-26-007457",
+    "release_date": "2026-12-08",
+    "period_end": "2026-11-28",
+    "period_label": "Thanksgiving period ended 28 November 2026 (preliminary unit sales only)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says preliminary Thanksgiving-period unit sales rose 51.0% on the same period in 2025.",
+        "quote": "today announced preliminary unit sales results for the 2026 Thanksgiving period1, reflecting a 51.0% increase compared to the comparable period in 20251."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says the unit sales growth shows commercial momentum built through 2026.",
+        "quote": "I believe our Thanksgiving period unit sales performance provides further evidence of the commercial momentum we have been building throughout 2026,"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The release says the unit sales figures may not reflect consolidated revenue trends for the fourth quarter.",
+        "quote": "The data presented above may not be reflective of year-over-year trends in consolidated revenue during the quarter ending December 31, 2026"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of commercial momentum and growing confidence in the company's strategy."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1809750-0001477932-26-007457.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1809750/000147793226007457/edbl_ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1809750/000147793226007457/0001477932-26-007457-index.htm",
+    "saved_at": "2026-12-10T06:07:26+08:00"
   }
 ]
