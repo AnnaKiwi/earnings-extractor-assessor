@@ -2541,5 +2541,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1809750/000147793226007457/edbl_ex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1809750/000147793226007457/0001477932-26-007457-index.htm",
     "saved_at": "2026-12-10T06:07:26+08:00"
+  },
+  {
+    "cik": "810136",
+    "company": "PHOTRONICS INC",
+    "accession": "0001140361-26-047453",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 220.33,
+        "unit": "USD millions",
+        "quote": "Revenue [1] | $ | 220,330"
+      },
+      "operating_income": {
+        "value": 45.47,
+        "unit": "USD millions",
+        "quote": "Operating income | 45,470"
+      },
+      "net_income": {
+        "value": 19.419,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Photronics, Inc. shareholders | $ | 19,419"
+      },
+      "diluted_eps": {
+        "value": 0.33,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.33"
+      }
+    },
+    "guidance": {
+      "text": "For the first quarter of fiscal 2027, Photronics expects revenue between $203 million and $223 million.",
+      "quote": "Revenue to be between $203 million and $223 million,"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says record high-end IC sales lifted fourth-quarter revenue above the mid-point of guidance.",
+        "quote": "High end IC achieved record levels driving Q4 revenue above the mid-point of our guidance range."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says tight memory conditions are disrupting electronics for emerging markets and weighing on near-term visibility.",
+        "quote": "Looking ahead, electronics for emerging markets continue to be disrupted by tight memory conditions weighing on near term visibility."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects the U.S. share of revenue to rise in 2027 as the Allen expansion starts shipping and Boise is positioned.",
+        "quote": "As 2027 progresses, we expect the U.S. to increase as a percentage of total revenue following initial shipments out of the Allen expansion and the positioning of our Boise facility."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites record high-end IC revenue above the guidance mid-point, but also says tight memory conditions weigh on near-term visibility."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/810136-0001140361-26-047453.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/0001140361-26-047453-index.htm",
+    "saved_at": "2026-12-11T06:11:18+08:00"
+  },
+  {
+    "cik": "75288",
+    "company": "OXFORD INDUSTRIES INC",
+    "accession": "0000075288-26-000106",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.79,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 293,790"
+      },
+      "operating_income": {
+        "value": -31.063,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | $ | (31,063)"
+      },
+      "net_income": {
+        "value": -24.192,
+        "unit": "USD millions",
+        "quote": "Net earnings (loss) | $ | (24,192)"
+      },
+      "diluted_eps": {
+        "value": -1.61,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (1.61)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2026, Oxford expects net sales of $340 million to $360 million, against $374 million a year earlier.",
+      "quote": "For the fourth quarter of fiscal 2026, the Company expects net sales to be between $340 million and $360 million compared to net sales of $374 million in the fourth quarter of fiscal 2025."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter comparable sales were weaker than expected as consumers stayed selective, though Tommy Bahama outperformed.",
+        "quote": "For the third quarter, comparable sales overall were weaker than anticipated as consumers remained highly selective in a competitive and promotional environment, although Tommy Bahama continued to outperform our other brands."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says a shift in sales mix and more markdowns weighed on gross margin, leaving adjusted loss per share slightly below guidance.",
+        "quote": "the resulting shift in sales mix, together with greater-than-anticipated markdown pressure, weighed on gross margin and resulted in an adjusted loss per share slightly below our guidance range."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is lowering its full-year net sales and adjusted EPS guidance.",
+        "quote": "we do not expect the remaining selling periods to fully offset the shortfall experienced to date, and we are lowering our full-year net sales and adjusted earnings per share guidance."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO says Project Catalyst is meant to cut costs and should improve profitability over the programme, but not materially in fiscal 2026.",
+        "quote": "Although we do not expect material profitability benefits in fiscal 2026, we expect Project Catalyst to deliver meaningful profitability improvement over the course of the program."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says sales were weaker than anticipated, markdowns weighed on margin, and full-year sales and adjusted EPS guidance are being lowered."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/75288-0000075288-26-000106.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
+    "saved_at": "2026-12-11T06:11:18+08:00"
   }
 ]
