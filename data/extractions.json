@@ -2673,5 +2673,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
     "saved_at": "2026-12-11T06:11:18+08:00"
+  },
+  {
+    "cik": "798081",
+    "company": "LAKELAND INDUSTRIES INC",
+    "accession": "0001193125-26-493181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 48.375,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 48,375 | $ | 47,586"
+      },
+      "operating_income": {
+        "value": -2.333,
+        "unit": "USD millions",
+        "quote": "Operating loss | (2,333 | )"
+      },
+      "net_income": {
+        "value": -2.695,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (2,695 | )"
+      },
+      "diluted_eps": {
+        "value": -0.27,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.27 | )"
+      }
+    },
+    "guidance": {
+      "text": "The company reiterates its target of high single-digit revenue growth for fiscal 2027, excluding divested product lines.",
+      "quote": "The Company reiterates its target of high single-digit year-over-year revenue growth for fiscal 2027 as well as over the longer term, excluding divested product lines."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the quarter showed year-over-year improvement in revenue, gross margin and profitability.",
+        "quote": "Our third-quarter results demonstrate meaningful year-over-year improvement in revenue, gross margin and profitability"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says gross margin expanded 468 basis points year over year.",
+        "quote": "Gross margin expanded 468 basis points year over year, Adjusted EBITDA improved significantly compared with the prior-year quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says operating expenses fell both sequentially and year over year, and restructuring should finish by year-end.",
+        "quote": "Operating expenses declined both sequentially and year over year, and we expect to complete our remaining restructuring actions by fiscal year-end"
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CFO says tariffs, currency moves and some operating costs remain challenges.",
+        "quote": "While tariffs, foreign currency fluctuations and certain operating costs continue to present challenges, we believe the actions underway provide further opportunities to improve profitability."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management describes meaningful progress but says there is still work to do and names tariffs, currency and costs as continuing challenges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/798081-0001193125-26-493181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/0001193125-26-493181-index.htm",
+    "saved_at": "2026-12-12T06:11:20+08:00"
+  },
+  {
+    "cik": "1836833",
+    "company": "Planet Labs PBC",
+    "accession": "0001193125-26-493171",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 107.07,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 107,070 | $ | 81,254"
+      },
+      "operating_income": {
+        "value": -22.121,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (22,121 | )"
+      },
+      "net_income": {
+        "value": -16.827,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (16,827 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share attributable to common stockholders | $ | (0.05 | )"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Planet expects revenue of about $113 million to $118 million.",
+      "quote": "For the fourth quarter of fiscal year 2027, ending January 31, 2027, Planet expects revenue to be in the range of approximately $113 million to $118 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter revenue was $107 million, 32% higher than a year earlier.",
+        "quote": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says Planet signed the largest deal in its history in November, a €450 million contract expansion.",
+        "quote": "our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CFO says revenue growth is turning into significant operating leverage.",
+        "quote": "Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter outstanding and the CFO speaks of robust performance and exceptional execution, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1836833-0001193125-26-493171.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm",
+    "saved_at": "2026-12-12T06:11:20+08:00"
   }
 ]
