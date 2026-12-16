@@ -3032,5 +3032,87 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/0001493152-26-056663-index.htm",
     "saved_at": "2026-12-16T06:11:27+08:00"
+  },
+  {
+    "cik": "1587987",
+    "company": "NewtekOne, Inc.",
+    "accession": "0001628280-26-079107",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (dividend notice, no results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1587987-0001628280-26-079107.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+    "saved_at": "2026-12-17T06:11:21+08:00"
+  },
+  {
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "accession": "0001193125-26-497549",
+    "release_date": "2026-12-15",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.061,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 381,061"
+      },
+      "operating_income": {
+        "value": 20.38,
+        "unit": "USD millions",
+        "quote": "Operating income | 20,380"
+      },
+      "net_income": {
+        "value": 42.563,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to controlling interest | $ | 42,563"
+      },
+      "diluted_eps": {
+        "value": 0.87,
+        "unit": "USD per share",
+        "quote": "Earnings per share on a fully diluted basis (“EPS – diluted”) improved to $0.87 from $0.55 per share"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered double-digit organic growth and meaningful earnings improvement in the second quarter.",
+        "quote": "In Q2, we delivered once again. We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says sales grew in both segments, with strong earnings growth in Trade & Specialty Solutions and more from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across the company's end markets, including liquid cooling for data centres.",
+        "quote": "We believe there are attractive growth opportunities across our end markets"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again, cites double-digit organic growth and sees attractive growth opportunities."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/108516-0001193125-26-497549.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "saved_at": "2026-12-17T06:11:21+08:00"
   }
 ]
