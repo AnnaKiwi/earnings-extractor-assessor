@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T17:36:18+08:00",
+  "fetched_at": "2026-12-17T09:45:52+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-15",
+    "start": "2026-12-16",
     "end": "2026-12-16",
     "first_run": false,
     "note": null
@@ -14,87 +14,81 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 252 ms"
+      "detail": "HTTP 200, 10 KB in 48 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 23 ms"
+      "detail": "HTTP 200, 149 KB in 31 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 16 ms"
+      "detail": "HTTP 200, 156 KB in 17 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 18 ms"
+      "detail": "HTTP 200, 153 KB in 26 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
+      "name": "SideChannel, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 31 ms"
+      "detail": "HTTP 200, 1 KB in 87 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+      "name": "SideChannel, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 110 ms"
+      "detail": "HTTP 200, 62 KB in 80 ms"
     },
     {
-      "name": "NewtekOne, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+      "name": "MILLERKNOLL, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 66 ms"
+      "detail": "HTTP 200, 1 KB in 81 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/index.json",
+      "name": "MILLERKNOLL, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 27 ms"
-    },
-    {
-      "name": "WORTHINGTON ENTERPRISES, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 1,146 KB in 83 ms"
+      "detail": "HTTP 200, 595 KB in 111 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 25 ms"
+      "detail": "HTTP 200, 3,175 KB in 35 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 32 ms"
+      "detail": "HTTP 200, 4,447 KB in 25 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 59 ms"
+      "detail": "HTTP 200, 2,745 KB in 21 ms"
     },
     {
-      "name": "NewtekOne, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
+      "name": "SideChannel, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 134 ms"
+      "detail": "HTTP 200, 1,582 KB in 331 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
+      "name": "MILLERKNOLL, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066382.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 456 ms"
+      "detail": "HTTP 200, 3,840 KB in 275 ms"
     },
     {
       "name": "PERMIAN BASIN ROYALTY TRUST company facts",
@@ -106,45 +100,51 @@
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 413 ms"
+      "detail": "HTTP 200, 5,121 KB in 27 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 208 ms"
+      "detail": "HTTP 200, 3,693 KB in 25 ms"
     },
     {
       "name": "Edible Garden AG Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001809750.json",
       "ok": true,
-      "detail": "HTTP 200, 706 KB in 140 ms"
+      "detail": "HTTP 200, 706 KB in 132 ms"
     },
     {
       "name": "PHOTRONICS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810136.json",
       "ok": true,
-      "detail": "HTTP 200, 3,154 KB in 208 ms"
+      "detail": "HTTP 200, 3,154 KB in 41 ms"
+    },
+    {
+      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,975 KB in 23 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000066382.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000810136.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001022505.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001809750.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_index.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_wor-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json"
+    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_index.json",
+    "www.sec.gov_Archives_edgar_data_66382_000006638226000180_index.json",
+    "www.sec.gov_Archives_edgar_data_66382_000006638226000180_mlkn8k_11282026ex991.htm"
   ]
 }
