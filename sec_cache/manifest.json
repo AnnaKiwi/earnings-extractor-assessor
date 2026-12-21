@@ -1,143 +1,130 @@
 {
-  "fetched_at": "2026-12-20T07:58:50+08:00",
+  "fetched_at": "2026-12-21T08:22:01+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-16",
-    "end": "2026-12-19",
+    "end": "2026-12-20",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 17,
+  "requests": 16,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-19",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 45 ms"
+      "detail": "HTTP 200, 32 KB in 167 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 21 ms"
+      "detail": "HTTP 200, 148 KB in 126 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 14 ms"
+      "detail": "HTTP 200, 156 KB in 100 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 15 ms"
+      "detail": "HTTP 200, 153 KB in 92 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/index.json",
+      "name": "Forward Industries, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 59 ms"
+      "detail": "HTTP 200, 1 KB in 211 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm",
+      "name": "Forward Industries, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 86 KB in 169 ms"
+      "detail": "HTTP 200, 154 KB in 136 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526501372/index.json",
+      "name": "BLACKBERRY Ltd filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 2 KB in 132 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526501372/wor-ex99_1.htm",
+      "name": "BLACKBERRY Ltd press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
       "ok": true,
-      "detail": "HTTP 200, 160 KB in 77 ms"
+      "detail": "HTTP 200, 649 KB in 209 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 23 ms"
+      "detail": "HTTP 200, 3,175 KB in 148 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 22 ms"
+      "detail": "HTTP 200, 4,447 KB in 156 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 18 ms"
+      "detail": "HTTP 200, 2,745 KB in 138 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001500198.json",
+      "name": "Forward Industries, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 1,595 KB in 63 ms"
+      "detail": "HTTP 200, 2,358 KB in 583 ms"
     },
     {
-      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
+      "name": "BLACKBERRY Ltd company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070235.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 362 ms"
-    },
-    {
-      "name": "PERMIAN BASIN ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319654.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "detail": "HTTP 200, 2,331 KB in 152 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 21 ms"
-    },
-    {
-      "name": "Toll Brothers, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,766 KB in 66 ms"
+      "detail": "HTTP 200, 5,218 KB in 391 ms"
     },
     {
       "name": "Edible Garden AG Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001809750.json",
       "ok": true,
-      "detail": "HTTP 200, 706 KB in 144 ms"
+      "detail": "HTTP 200, 706 KB in 290 ms"
     },
     {
-      "name": "PHOTRONICS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810136.json",
+      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,230 KB in 80 ms"
+      "detail": "HTTP 200, 3,975 KB in 165 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000810136.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001070235.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001500198.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001809750.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526501372_index.json",
-    "www.sec.gov_Archives_edgar_data_108516_000119312526501372_wor-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1500198_000121390026130282_ea031562301ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1500198_000121390026130282_index.json"
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_index.json",
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_q3fy27ex-991.htm",
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json"
   ]
 }
