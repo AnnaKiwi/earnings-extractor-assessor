@@ -3114,5 +3114,99 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
     "saved_at": "2026-12-17T06:11:21+08:00"
+  },
+  {
+    "cik": "1724009",
+    "company": "PermRock Royalty Trust",
+    "accession": "0001193125-26-502578",
+    "release_date": "2026-12-18",
+    "period_end": "2026-10-31",
+    "period_label": "month of October 2026 (December distribution)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Trust says oil cash receipts rose $0.12 million from the prior month to $1.30 million; T2S puts this mainly down to higher oil prices and volumes.",
+        "quote": "T2S Permian Acquisition II LLC (“T2S”) informed the Trust that this increase was primarily due to an increase in oil sales prices and oil sales volumes."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The Trust says direct operating expenses fell by about $0.03 million from the prior month to $0.51 million.",
+        "quote": "Total direct operating expenses, including marketing, lease operating expenses, and workover expenses, were $0.51 million, a decrease of approximately $0.03 million from the prior month’s distribution period."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The Trust says severance and ad valorem taxes rose by about $0.30 million from the prior month to $0.36 million.",
+        "quote": "Severance and ad valorem taxes included in this month’s net profits calculation were $0.36 million, an increase of approximately $0.30 million from the prior month’s distribution period."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The Trust reports higher oil and gas receipts and lower operating expenses in factual terms, alongside higher taxes and a recoupment that reduced the month's net profits."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1724009-0001193125-26-502578.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/prt-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+    "saved_at": "2026-12-23T06:11:22+08:00"
+  },
+  {
+    "cik": "1022505",
+    "company": "SideChannel, Inc.",
+    "accession": "0001493152-26-056957",
+    "release_date": "2026-12-16",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026 (preliminary, full year only)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says full-year gross margin rose to 55.9% and gross profit grew 5.5%, although reported revenue declined.",
+        "quote": "Gross margin rose to 55.9%, reflecting our move of our principal consultants to an independent contractor model, and gross profit grew 5.5% even though reported revenue declined."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says that from April the company took steps to cut annual operating expenses by about $1.2 million.",
+        "quote": "Beginning in April, we took steps to reduce annual operating expenses by approximately $1.2 million, and we enter fiscal 2027 as a leaner organization."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the focus for fiscal 2027 is a return to revenue growth and positive cash flow from operations.",
+        "quote": "Our focus for fiscal 2027 is returning to revenue growth and generating positive cash flow from operations."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "Management has concluded that there is substantial doubt about the company's ability to continue as a going concern.",
+        "quote": "Management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO points to a higher gross margin and a leaner organisation, but calls the year a reset, notes lower revenue, and management states substantial doubt about going concern."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1022505-0001493152-26-056957.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm",
+    "saved_at": "2026-12-23T06:11:22+08:00"
   }
 ]
