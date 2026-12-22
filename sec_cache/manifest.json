@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T10:38:55+08:00",
+  "fetched_at": "2026-12-22T10:50:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,19 +16,19 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-21",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 148 ms"
+      "detail": "HTTP 200, 34 KB in 712 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 60 ms"
+      "detail": "HTTP 200, 148 KB in 52 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 47 ms"
+      "detail": "HTTP 200, 156 KB in 39 ms"
     },
     {
       "name": "Meta Platforms filings list",
@@ -40,43 +40,43 @@
       "name": "PermRock Royalty Trust filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 57 ms"
+      "detail": "HTTP 200, 1 KB in 137 ms"
     },
     {
       "name": "PermRock Royalty Trust press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/prt-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 30 KB in 37 ms"
+      "detail": "HTTP 200, 30 KB in 216 ms"
     },
     {
       "name": "SideChannel, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 34 ms"
+      "detail": "HTTP 200, 1 KB in 219 ms"
     },
     {
       "name": "SideChannel, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 62 KB in 40 ms"
+      "detail": "HTTP 200, 62 KB in 746 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 56 ms"
+      "detail": "HTTP 200, 3,175 KB in 32 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 46 ms"
+      "detail": "HTTP 200, 4,447 KB in 32 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 32 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "PermRock Royalty Trust company facts",
@@ -88,19 +88,19 @@
       "name": "SideChannel, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 1,582 KB in 324 ms"
+      "detail": "HTTP 200, 1,582 KB in 383 ms"
     },
     {
       "name": "Edible Garden AG Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001809750.json",
       "ok": true,
-      "detail": "HTTP 200, 706 KB in 125 ms"
+      "detail": "HTTP 200, 706 KB in 523 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 129 ms"
+      "detail": "HTTP 200, 3,975 KB in 338 ms"
     }
   ],
   "files": [
