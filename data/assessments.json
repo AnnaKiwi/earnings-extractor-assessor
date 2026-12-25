@@ -64199,5 +64199,848 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-25T06:37:33+08:00"
+  },
+  {
+    "accession": "0001477932-26-007457",
+    "cik": "1809750",
+    "company": "Edible Garden AG Inc",
+    "period_end": "2026-11-28",
+    "period_label": "Thanksgiving period ended 28 November 2026 (preliminary unit sales only)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives preliminary Thanksgiving-period unit sales only, with no revenue figure."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives preliminary Thanksgiving-period unit sales only, with no operating income figure."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives preliminary Thanksgiving-period unit sales only, with no net income figure."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives preliminary Thanksgiving-period unit sales only, with no EPS figure."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted and none was wrong; the release gives none of the four. All three claim quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so nothing is missing. It gives no guidance."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable: M1 holds the key 51.0% and M3 the caution that it may not reflect revenue. The split (cut herbs +66%, potted +14%) and the dates (8 to 28 November) need the release."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The 51.0% is given only as a percentage (cut herbs +66%, potted herbs +14%), with no unit counts to test it; the fundamentals hold no figures for the period."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The release gives only the 51.0% rise in unit sales over three weeks, and no revenue or profit for 2026, so 'momentum built through 2026' cannot be tested."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "A caution, not a result: the release gives no revenue for the quarter ending 31 December, and the fundamentals hold none, so the link between unit sales and revenue cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "not supported",
+      "reason": "The numbers cannot bear out a positive reading: the release gives no revenue or profit, only a preliminary 51.0% rise in unit sales, and warns it may not reflect revenue trends."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says preliminary Thanksgiving-period unit sales rose 51.0% on the same period in 2025.",
+        "quote": "today announced preliminary unit sales results for the 2026 Thanksgiving period1, reflecting a 51.0% increase compared to the comparable period in 20251.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says the unit sales growth shows commercial momentum built through 2026.",
+        "quote": "I believe our Thanksgiving period unit sales performance provides further evidence of the commercial momentum we have been building throughout 2026,",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The release says the unit sales figures may not reflect consolidated revenue trends for the fourth quarter.",
+        "quote": "The data presented above may not be reflective of year-over-year trends in consolidated revenue during the quarter ending December 31, 2026",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of commercial momentum and growing confidence in the company's strategy."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:27+08:00"
+  },
+  {
+    "accession": "0001193125-26-497549",
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote 'Net sales | $ | 381,061' is in the release and holds 381.061 USD millions (in USD thousands). The SEC's filed figures could not be read today (network refused)."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote 'Operating income | 20,380' is in the release and holds 20.38 USD millions (in USD thousands). The SEC's filed figures could not be read today (network refused)."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote 'Net earnings attributable to controlling interest | $ | 42,563' is in the release and holds 42.563 USD millions. The SEC's filed figures could not be read today (network refused)."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote, 'improved to $0.87 from $0.55 per share', is in the release and holds 0.87 USD. The SEC's filed figures could not be read today (network refused)."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Every quote is in the release and holds its number (381,061, 20,380, 42,563, 0.87). The filed figures could not be read today, so the check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there with quotes. The release gives no guidance, so nothing is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: four figures with exact quotes, three claims and a tone. The analyst may note that net earnings of 42.563 rest on equity income of 38.8 million from affiliates."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "381.061 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "20.38 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "42.563 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "On the release's own tables: revenue rose 16.4% on a year ago to 381.061, or 10.2% without the $20.3 million from acquisitions. Operating income rose 66.2% to 20.38 and net income 55.7% to 42.563."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "On the release's own text: Building Performance sales rose 17.7% to 244.3 and Trade & Specialty 14.0% to 136.8; T&S adjusted EBITDA rose 8.7 to 23.9; equity income rose 9.7 to 38.8 (WAVE +3.3, ClarkDietrich +4.7)."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "An outlook claim, consistent with the latest trend in the release's own tables: revenue rose 16.4% on a year ago and operating margin rose to 5.3% from 3.7%. No guidance figure tests it further."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "On the release's own tables: revenue +16.4%, operating income +66.2% and EPS 0.87 from 0.55 on a year ago bear it out. Operating cash flow fell to 41.2 from 51.5 (USD millions)."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 381.061,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 20.38,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 42.563,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.87,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 5.348225087321977,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.169602767011057,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered double-digit organic growth and meaningful earnings improvement in the second quarter.",
+        "quote": "In Q2, we delivered once again. We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says sales grew in both segments, with strong earnings growth in Trade & Specialty Solutions and more from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across the company's end markets, including liquid cooling for data centres.",
+        "quote": "We believe there are attractive growth opportunities across our end markets",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again, cites double-digit organic growth and sees attractive growth opportunities."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:27+08:00"
+  },
+  {
+    "accession": "0001193125-26-502578",
+    "cik": "1724009",
+    "company": "PermRock Royalty Trust",
+    "period_end": "2026-10-31",
+    "period_label": "month of October 2026 (December distribution)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release is a monthly distribution notice for October 2026 and gives no quarterly revenue."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release is a monthly distribution notice for October 2026 and gives no quarterly operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release is a monthly distribution notice for October 2026 and gives no quarterly net income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release is a monthly distribution notice for October 2026 and gives no quarterly EPS."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted and none was wrong; the notice gives none of the four quarterly figures. All three claim quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but a monthly royalty trust notice gives none of them, so nothing is missing. It gives no guidance."
+      },
+      "S3": {
+        "score": 3,
+        "reason": "The claims and tone are usable, but the extract does not hold the distribution of $0.007891 per unit ($96,007.03), so the analyst must open the release for the key number."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "On the release's own table: oil price rose to $98.50 from $92.63 a barrel and volume to 13,176 from 12,761 barrels, which gives about $1.30 million against $1.18 million. Barrels a day were flat at 425."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The release gives $0.51 million and a fall of about $0.03 million in its text only, with no prior-month figure or cost table, and the fundamentals hold no monthly figures."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "The release gives $0.36 million and a rise of about $0.30 million in its text only, with no prior-month figure or tax table, and the fundamentals hold no monthly figures."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The release is mixed: oil receipts rose $0.12 million and operating expenses fell $0.03 million, but taxes rose $0.30 million and the recoupment took $58,469 net from the Trust."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Trust says oil cash receipts rose $0.12 million from the prior month to $1.30 million; T2S puts this mainly down to higher oil prices and volumes.",
+        "quote": "T2S Permian Acquisition II LLC (“T2S”) informed the Trust that this increase was primarily due to an increase in oil sales prices and oil sales volumes.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The Trust says direct operating expenses fell by about $0.03 million from the prior month to $0.51 million.",
+        "quote": "Total direct operating expenses, including marketing, lease operating expenses, and workover expenses, were $0.51 million, a decrease of approximately $0.03 million from the prior month’s distribution period.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The Trust says severance and ad valorem taxes rose by about $0.30 million from the prior month to $0.36 million.",
+        "quote": "Severance and ad valorem taxes included in this month’s net profits calculation were $0.36 million, an increase of approximately $0.30 million from the prior month’s distribution period.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The Trust reports higher oil and gas receipts and lower operating expenses in factual terms, alongside higher taxes and a recoupment that reduced the month's net profits."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:27+08:00"
+  },
+  {
+    "accession": "0001493152-26-056957",
+    "cik": "1022505",
+    "company": "SideChannel, Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026 (preliminary, full year only)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives only the full year (revenue of 6,606 USD thousands), not the quarter."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives only the full year (an operating loss of 1,113 USD thousands), not the quarter."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives only the full year (a net loss of 1,102 USD thousands), not the quarter."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty (null); the release gives only the full year (a loss per share of $0.24), not the quarter."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted and none was wrong; the release gives the full year only, and the watcher did not pass it off as a quarter. All four claim quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four quarterly figures are empty, but the release gives only full-year figures, so nothing is missing for the quarter. It gives no numerical guidance."
+      },
+      "S3": {
+        "score": 3,
+        "reason": "The claims and going concern warning are usable, but the analyst must open the release for full-year revenue (6,606), operating loss (1,113), net loss (1,102) and loss per share ($0.24)."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "On the release's own table: gross profit rose 5.5% to 3,696 from 3,504 and revenue fell 10.1% to 6,606 from 7,351, a margin of 55.9% against 47.7%. About 260 of the 820 basis points came from a change in presentation."
+      },
+      "M2": {
+        "verdict": "does not match",
+        "reason": "The claim leaves out that full-year operating expenses rose 8.8% to 4,809 from 4,422 (USD thousands). Staff fell to 12 from 23, but the release gives no figure since April that shows the $1.2 million saving."
+      },
+      "M3": {
+        "verdict": "does not match",
+        "reason": "An outlook claim, not consistent with the latest trend: full-year revenue fell 10.1% to 6,606 from 7,351, the net loss widened to 1,102 from 892, and cash and short-term investments fell by 907 to 258 (USD thousands)."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "The release's own figures bear it out: a net loss of 1,102, cash of 258 and a working capital deficit of 54 at 30 September 2026 (all USD thousands)."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The numbers are mixed: gross margin rose to 55.9% from 47.7%, but revenue fell 10.1%, the net loss widened to 1,102 from 892 (USD thousands), and management states going concern doubt."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says full-year gross margin rose to 55.9% and gross profit grew 5.5%, although reported revenue declined.",
+        "quote": "Gross margin rose to 55.9%, reflecting our move of our principal consultants to an independent contractor model, and gross profit grew 5.5% even though reported revenue declined.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says that from April the company took steps to cut annual operating expenses by about $1.2 million.",
+        "quote": "Beginning in April, we took steps to reduce annual operating expenses by approximately $1.2 million, and we enter fiscal 2027 as a leaner organization.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the focus for fiscal 2027 is a return to revenue growth and positive cash flow from operations.",
+        "quote": "Our focus for fiscal 2027 is returning to revenue growth and generating positive cash flow from operations.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "Management has concluded that there is substantial doubt about the company's ability to continue as a going concern.",
+        "quote": "Management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO points to a higher gross margin and a leaner organisation, but calls the year a reset, notes lower revenue, and management states substantial doubt about going concern."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:27+08:00"
   }
 ]
