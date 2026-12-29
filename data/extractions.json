@@ -3208,5 +3208,102 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm",
     "saved_at": "2026-12-23T06:11:22+08:00"
+  },
+  {
+    "cik": "1782303",
+    "company": "Serapha Bio, Inc.",
+    "accession": "0001193125-26-507016",
+    "release_date": "2026-12-22",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026 (merger news, no results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "Serapha expects its cash balance to fund its operations into mid-2028. It gives no revenue or profit outlook.",
+      "quote": "Serapha’s cash balance is expected to fund the Company’s operations into mid-2028."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The company says it has completed private financing of about $230 million in gross proceeds.",
+        "quote": "Serapha has completed its previously announced private financing totaling approximately $230 million in gross proceeds"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the company enters the public markets with the resources to advance SERP-01 and carry out its clinical strategy.",
+        "quote": "We are entering the public markets with the resources to advance SERP-01, our potentially best-in-class in vivo base editing therapy, and execute on our clinical development strategy."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects to dose the first Phase 2/3 patients in early 2027 and to give more clinical data by mid-2027.",
+        "quote": "Serapha expects to dose the first patients in early 2027 and to disclose additional clinical data from SERP-01 by mid-2027."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the early clinical data encouraging, says the company is well positioned and is proud of what the team has accomplished."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1782303-0001193125-26-507016.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm",
+    "saved_at": "2026-12-30T06:11:18+08:00"
+  },
+  {
+    "cik": "1471727",
+    "company": "SRX Global Inc.",
+    "accession": "0001493152-26-058209",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026 (full year only)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The company says full-year net sales rose 92%, largely because it had a full year of Halo against just over five months the year before.",
+        "quote": "Net sales increased 92% to $12.6 million from $6.5 million in fiscal 2025, largely reflecting a full year of Halo operations compared with just over five months following the April 2025 reverse merger."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The company says full-year gross profit rose to $4.1 million and gross margin widened to 32.8% from 23.4%.",
+        "quote": "Gross profit increased to $4.1 million from $1.5 million, with gross margin expanding approximately 940 basis points to 32.8% from 23.4%."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The company says its full-year consolidated net loss narrowed to $21.7 million, against a prior year that included a large loss from discontinued operations.",
+        "quote": "Consolidated net loss narrowed to $21.7 million from $45.0 million in fiscal 2025, which included a $36.4 million loss from discontinued operations related to the Company’s former healthcare business."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the company enters fiscal 2027 with no outstanding borrowings, substantial liquidity and a diversified portfolio.",
+        "quote": "We enter fiscal 2027 with no outstanding borrowings, substantial liquidity, a diversified portfolio that is already generating investment income and cash proceeds"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a pivotal year and points to substantial liquidity and multiple opportunities to unlock value."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1471727-0001493152-26-058209.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
+    "saved_at": "2026-12-30T06:11:18+08:00"
   }
 ]
